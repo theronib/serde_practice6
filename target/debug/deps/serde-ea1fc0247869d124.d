@@ -1,0 +1,12 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Practice6/serde_01/target/debug/deps/serde-ea1fc0247869d124.d: /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Practice6/serde_01/target/debug/build/serde-7cb620e44cc644da/out/private.rs
+
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Practice6/serde_01/target/debug/deps/libserde-ea1fc0247869d124.rmeta: /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Practice6/serde_01/target/debug/build/serde-7cb620e44cc644da/out/private.rs
+
+/Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/macbookpro/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Practice6/serde_01/target/debug/build/serde-7cb620e44cc644da/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth Year/Rust/Practice6/serde_01/target/debug/build/serde-7cb620e44cc644da/out

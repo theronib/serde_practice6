@@ -1,0 +1,1 @@
+/Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Practice6/serde_01/target/debug/serde_01: /Users/macbookpro/Desktop/Studying/University/Lessons/Fourth\ Year/Rust/Practice6/serde_01/src/main.rs
